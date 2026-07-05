@@ -1,0 +1,769 @@
+date,region,category,product,units,revenue
+2025-07-01,Latin America,Beauty,Argan Oil Shampoo,8,157.98
+2025-07-02,Europe,Sporting Goods,Adjustable Dumbbell Set,23,1759.66
+2025-07-02,APAC,Electronics,Portable Charger,46,1442.32
+2025-07-03,APAC,Apparel,Performance Running Tee,25,823.01
+2025-07-04,North America,Beauty,Hydrating Face Serum,80,3237.56
+2025-07-04,APAC,Home & Kitchen,Ceramic Cookware Set,38,5571.11
+2025-07-04,APAC,Beauty,Hydrating Face Serum,47,1854.64
+2025-07-05,APAC,Electronics,Smart Home Hub,31,3508.21
+2025-07-06,APAC,Apparel,Classic Denim Jacket,43,3275.68
+2025-07-07,North America,Apparel,Classic Denim Jacket,29,2331.23
+2025-07-08,North America,Electronics,4K Streaming Stick,29,1521.81
+2025-07-08,Europe,Electronics,Smart Home Hub,57,7088.57
+2025-07-08,Europe,Home & Kitchen,Stainless Steel Blender,19,1245.28
+2025-07-08,Latin America,Beauty,Hydrating Face Serum,12,479.52
+2025-07-09,North America,Home & Kitchen,Stainless Steel Blender,68,3939.42
+2025-07-09,North America,Home & Kitchen,Air Purifier,24,4339.42
+2025-07-09,Europe,Beauty,Argan Oil Shampoo,18,367.14
+2025-07-09,APAC,Home & Kitchen,Air Purifier,42,6357.81
+2025-07-09,Latin America,Home & Kitchen,Ceramic Cookware Set,21,3142.37
+2025-07-10,APAC,Sporting Goods,Adjustable Dumbbell Set,28,2457.4
+2025-07-11,North America,Sporting Goods,Adjustable Dumbbell Set,20,1715.88
+2025-07-11,Europe,Sporting Goods,Yoga Mat Pro,32,1057.75
+2025-07-11,Europe,Beauty,Hydrating Face Serum,22,923.79
+2025-07-12,North America,Sporting Goods,Yoga Mat Pro,71,2781.96
+2025-07-12,Europe,Apparel,Classic Denim Jacket,30,2459.46
+2025-07-12,APAC,Beauty,Argan Oil Shampoo,42,807.43
+2025-07-13,Latin America,Sporting Goods,Yoga Mat Pro,35,1389.8
+2025-07-15,Europe,Electronics,Portable Charger,45,1511.13
+2025-07-15,APAC,Apparel,Wool Blend Sweater,32,3469.62
+2025-07-15,Latin America,Sporting Goods,Trail Running Shoes,32,3531.84
+2025-07-17,APAC,Sporting Goods,Trail Running Shoes,42,4714.84
+2025-07-18,North America,Apparel,Performance Running Tee,27,902.85
+2025-07-18,North America,Apparel,Wool Blend Sweater,42,3929.2
+2025-07-18,North America,Beauty,Matte Lipstick Duo,33,822.56
+2025-07-18,APAC,Electronics,Wireless Earbuds Pro,20,1825.17
+2025-07-19,North America,Electronics,Portable Charger,42,1262.64
+2025-07-19,Latin America,Beauty,Matte Lipstick Duo,22,542.01
+2025-07-20,Europe,Apparel,Wool Blend Sweater,44,4222.81
+2025-07-20,Latin America,Electronics,4K Streaming Stick,15,629.04
+2025-07-21,North America,Electronics,Wireless Earbuds Pro,21,2004.44
+2025-07-21,APAC,Beauty,Matte Lipstick Duo,31,676.8
+2025-07-22,North America,Electronics,Smart Home Hub,64,8368.36
+2025-07-22,Europe,Home & Kitchen,Air Purifier,28,4810.36
+2025-07-22,Latin America,Home & Kitchen,Stainless Steel Blender,20,1380.32
+2025-07-23,Europe,Electronics,Wireless Earbuds Pro,14,1306.28
+2025-07-23,Europe,Apparel,Performance Running Tee,61,2038.69
+2025-07-24,Latin America,Apparel,Performance Running Tee,20,557.29
+2025-07-24,Latin America,Sporting Goods,Adjustable Dumbbell Set,26,2461.83
+2025-07-25,Europe,Electronics,4K Streaming Stick,26,1113.4
+2025-07-25,Latin America,Electronics,Wireless Earbuds Pro,33,3305.73
+2025-07-25,Latin America,Apparel,Wool Blend Sweater,21,1771.02
+2025-07-26,North America,Home & Kitchen,Ceramic Cookware Set,24,3399.21
+2025-07-26,North America,Sporting Goods,Trail Running Shoes,17,1880.82
+2025-07-26,Latin America,Electronics,Portable Charger,15,455.37
+2025-07-28,APAC,Home & Kitchen,Stainless Steel Blender,50,3583.89
+2025-07-29,North America,Beauty,Argan Oil Shampoo,72,1399.75
+2025-07-29,Europe,Beauty,Matte Lipstick Duo,59,1398.52
+2025-07-29,APAC,Electronics,4K Streaming Stick,34,1597.03
+2025-07-29,Latin America,Apparel,Classic Denim Jacket,22,1499.14
+2025-07-30,Europe,Home & Kitchen,Ceramic Cookware Set,45,6636.48
+2025-07-30,Europe,Sporting Goods,Trail Running Shoes,61,7603.4
+2025-07-30,Latin America,Electronics,Smart Home Hub,16,2364.51
+2025-07-31,APAC,Sporting Goods,Yoga Mat Pro,40,1620.17
+2025-07-31,Latin America,Home & Kitchen,Air Purifier,12,1930.49
+2025-08-02,Europe,Home & Kitchen,Stainless Steel Blender,43,2961.01
+2025-08-02,Latin America,Home & Kitchen,Air Purifier,15,2670.47
+2025-08-03,North America,Beauty,Argan Oil Shampoo,79,1658.02
+2025-08-03,APAC,Home & Kitchen,Stainless Steel Blender,49,3201.58
+2025-08-03,Latin America,Apparel,Wool Blend Sweater,34,3415.1
+2025-08-04,APAC,Apparel,Performance Running Tee,12,350.96
+2025-08-04,Latin America,Sporting Goods,Trail Running Shoes,17,1938.21
+2025-08-05,Europe,Apparel,Wool Blend Sweater,21,1826.04
+2025-08-05,Latin America,Home & Kitchen,Stainless Steel Blender,22,1646.17
+2025-08-05,Latin America,Beauty,Matte Lipstick Duo,34,751.55
+2025-08-06,Europe,Electronics,Wireless Earbuds Pro,33,2920.57
+2025-08-06,Europe,Sporting Goods,Adjustable Dumbbell Set,14,1248.93
+2025-08-06,APAC,Home & Kitchen,Ceramic Cookware Set,29,4259.52
+2025-08-06,Latin America,Beauty,Argan Oil Shampoo,35,727.0
+2025-08-07,North America,Sporting Goods,Adjustable Dumbbell Set,27,2365.96
+2025-08-08,North America,Electronics,Wireless Earbuds Pro,19,1453.29
+2025-08-09,APAC,Apparel,Wool Blend Sweater,15,1360.45
+2025-08-09,APAC,Beauty,Matte Lipstick Duo,22,482.16
+2025-08-09,Latin America,Electronics,Wireless Earbuds Pro,21,1729.45
+2025-08-09,Latin America,Apparel,Classic Denim Jacket,11,843.03
+2025-08-10,APAC,Home & Kitchen,Air Purifier,37,6742.92
+2025-08-11,North America,Electronics,4K Streaming Stick,19,857.82
+2025-08-11,North America,Home & Kitchen,Air Purifier,70,9825.35
+2025-08-11,APAC,Electronics,4K Streaming Stick,20,949.36
+2025-08-11,APAC,Beauty,Argan Oil Shampoo,18,355.77
+2025-08-11,Latin America,Electronics,Portable Charger,29,1056.75
+2025-08-12,Latin America,Sporting Goods,Yoga Mat Pro,12,421.74
+2025-08-13,Europe,Electronics,Smart Home Hub,11,1372.35
+2025-08-14,North America,Apparel,Performance Running Tee,27,759.52
+2025-08-14,North America,Apparel,Wool Blend Sweater,39,3606.19
+2025-08-14,North America,Sporting Goods,Yoga Mat Pro,27,1014.5
+2025-08-14,Europe,Apparel,Classic Denim Jacket,49,4086.3
+2025-08-14,Latin America,Electronics,Smart Home Hub,31,3452.04
+2025-08-15,APAC,Apparel,Classic Denim Jacket,37,2940.54
+2025-08-16,North America,Apparel,Classic Denim Jacket,31,2398.39
+2025-08-16,Europe,Home & Kitchen,Air Purifier,39,6857.16
+2025-08-18,APAC,Sporting Goods,Yoga Mat Pro,22,876.98
+2025-08-19,Latin America,Home & Kitchen,Ceramic Cookware Set,23,3264.75
+2025-08-20,Europe,Beauty,Matte Lipstick Duo,13,272.87
+2025-08-21,North America,Home & Kitchen,Ceramic Cookware Set,21,2956.04
+2025-08-21,North America,Beauty,Matte Lipstick Duo,84,2219.23
+2025-08-21,APAC,Sporting Goods,Adjustable Dumbbell Set,33,3084.9
+2025-08-22,North America,Electronics,Smart Home Hub,48,6264.88
+2025-08-22,Europe,Sporting Goods,Trail Running Shoes,58,6308.48
+2025-08-22,Europe,Beauty,Argan Oil Shampoo,43,822.58
+2025-08-22,APAC,Electronics,Smart Home Hub,38,4839.09
+2025-08-23,Latin America,Apparel,Performance Running Tee,19,518.56
+2025-08-24,North America,Electronics,Portable Charger,79,2823.93
+2025-08-24,Europe,Home & Kitchen,Ceramic Cookware Set,28,3512.07
+2025-08-26,Europe,Apparel,Performance Running Tee,42,1432.06
+2025-08-26,Latin America,Sporting Goods,Adjustable Dumbbell Set,35,2685.03
+2025-08-28,North America,Home & Kitchen,Stainless Steel Blender,65,4649.88
+2025-08-28,North America,Sporting Goods,Trail Running Shoes,79,8697.05
+2025-08-28,North America,Beauty,Hydrating Face Serum,74,2733.09
+2025-08-28,Europe,Electronics,4K Streaming Stick,33,1402.89
+2025-08-28,Europe,Sporting Goods,Yoga Mat Pro,21,820.75
+2025-08-28,Latin America,Beauty,Hydrating Face Serum,18,783.37
+2025-08-29,APAC,Beauty,Hydrating Face Serum,14,597.39
+2025-08-30,Europe,Electronics,Portable Charger,54,1864.49
+2025-08-30,APAC,Electronics,Wireless Earbuds Pro,21,1964.17
+2025-08-30,APAC,Electronics,Portable Charger,43,1312.0
+2025-08-30,Latin America,Electronics,4K Streaming Stick,31,1333.21
+2025-08-31,Europe,Beauty,Hydrating Face Serum,60,2328.14
+2025-08-31,APAC,Sporting Goods,Trail Running Shoes,49,5100.22
+2025-09-01,Europe,Electronics,Smart Home Hub,39,5493.62
+2025-09-01,APAC,Home & Kitchen,Air Purifier,48,8457.26
+2025-09-03,North America,Home & Kitchen,Air Purifier,80,11877.14
+2025-09-03,Latin America,Home & Kitchen,Ceramic Cookware Set,10,1333.1
+2025-09-04,North America,Apparel,Classic Denim Jacket,40,2688.25
+2025-09-04,North America,Sporting Goods,Trail Running Shoes,74,7694.29
+2025-09-04,North America,Beauty,Matte Lipstick Duo,55,1258.89
+2025-09-05,Europe,Home & Kitchen,Air Purifier,21,3504.21
+2025-09-06,APAC,Sporting Goods,Yoga Mat Pro,44,1770.27
+2025-09-07,North America,Home & Kitchen,Ceramic Cookware Set,41,5550.14
+2025-09-07,Europe,Electronics,4K Streaming Stick,24,1249.66
+2025-09-07,Europe,Beauty,Argan Oil Shampoo,38,785.62
+2025-09-07,APAC,Apparel,Classic Denim Jacket,15,1010.72
+2025-09-07,APAC,Home & Kitchen,Stainless Steel Blender,40,2625.33
+2025-09-08,North America,Electronics,Portable Charger,32,1216.56
+2025-09-08,APAC,Electronics,Portable Charger,38,1220.13
+2025-09-09,Latin America,Home & Kitchen,Stainless Steel Blender,16,1216.28
+2025-09-10,Europe,Home & Kitchen,Stainless Steel Blender,38,2713.38
+2025-09-10,APAC,Electronics,4K Streaming Stick,31,1579.58
+2025-09-11,Europe,Home & Kitchen,Ceramic Cookware Set,32,4355.55
+2025-09-11,Europe,Beauty,Matte Lipstick Duo,36,849.01
+2025-09-11,APAC,Electronics,Smart Home Hub,13,1904.4
+2025-09-12,Latin America,Beauty,Argan Oil Shampoo,15,275.59
+2025-09-13,Europe,Sporting Goods,Adjustable Dumbbell Set,47,4688.48
+2025-09-13,APAC,Home & Kitchen,Ceramic Cookware Set,20,3035.77
+2025-09-13,Latin America,Sporting Goods,Trail Running Shoes,32,3674.4
+2025-09-14,Europe,Beauty,Hydrating Face Serum,53,2297.23
+2025-09-14,Latin America,Sporting Goods,Adjustable Dumbbell Set,18,1622.48
+2025-09-14,Latin America,Sporting Goods,Yoga Mat Pro,8,334.36
+2025-09-15,North America,Apparel,Wool Blend Sweater,38,3957.14
+2025-09-15,APAC,Apparel,Wool Blend Sweater,27,2664.85
+2025-09-15,APAC,Sporting Goods,Trail Running Shoes,11,1139.3
+2025-09-15,APAC,Beauty,Matte Lipstick Duo,38,1045.49
+2025-09-15,Latin America,Electronics,Wireless Earbuds Pro,24,2276.51
+2025-09-15,Latin America,Electronics,Smart Home Hub,32,4429.74
+2025-09-15,Latin America,Apparel,Wool Blend Sweater,8,711.15
+2025-09-16,North America,Apparel,Performance Running Tee,29,1016.14
+2025-09-16,APAC,Apparel,Performance Running Tee,36,1244.79
+2025-09-16,Latin America,Electronics,Portable Charger,19,715.23
+2025-09-17,Europe,Electronics,Wireless Earbuds Pro,17,1694.34
+2025-09-17,Latin America,Electronics,4K Streaming Stick,18,989.65
+2025-09-17,Latin America,Apparel,Performance Running Tee,20,589.94
+2025-09-19,North America,Beauty,Hydrating Face Serum,80,3123.59
+2025-09-19,Latin America,Beauty,Matte Lipstick Duo,17,347.52
+2025-09-20,Europe,Sporting Goods,Yoga Mat Pro,41,1514.1
+2025-09-20,APAC,Beauty,Argan Oil Shampoo,23,470.46
+2025-09-21,North America,Sporting Goods,Adjustable Dumbbell Set,49,4595.86
+2025-09-22,Europe,Electronics,Portable Charger,49,1839.48
+2025-09-22,Europe,Apparel,Classic Denim Jacket,21,1604.24
+2025-09-22,Europe,Apparel,Performance Running Tee,60,1990.94
+2025-09-22,Europe,Apparel,Wool Blend Sweater,56,5670.73
+2025-09-23,Latin America,Home & Kitchen,Air Purifier,10,1453.56
+2025-09-23,Latin America,Beauty,Hydrating Face Serum,6,280.78
+2025-09-26,North America,Electronics,Smart Home Hub,60,8285.8
+2025-09-26,North America,Beauty,Argan Oil Shampoo,35,686.19
+2025-09-26,APAC,Electronics,Wireless Earbuds Pro,41,3822.89
+2025-09-27,North America,Sporting Goods,Yoga Mat Pro,50,2150.37
+2025-09-27,Europe,Sporting Goods,Trail Running Shoes,11,1153.24
+2025-09-27,Latin America,Apparel,Classic Denim Jacket,25,2105.5
+2025-09-28,North America,Home & Kitchen,Stainless Steel Blender,29,1690.2
+2025-09-28,APAC,Beauty,Hydrating Face Serum,14,523.32
+2025-09-29,North America,Electronics,Wireless Earbuds Pro,42,3378.44
+2025-09-29,APAC,Sporting Goods,Adjustable Dumbbell Set,13,1131.02
+2025-09-30,North America,Electronics,4K Streaming Stick,36,1991.99
+2025-10-01,Europe,Electronics,Wireless Earbuds Pro,57,4615.46
+2025-10-01,Europe,Electronics,4K Streaming Stick,41,1851.42
+2025-10-01,Europe,Home & Kitchen,Stainless Steel Blender,56,3894.59
+2025-10-01,APAC,Beauty,Hydrating Face Serum,29,1105.11
+2025-10-03,APAC,Home & Kitchen,Stainless Steel Blender,20,1339.93
+2025-10-03,Latin America,Electronics,4K Streaming Stick,13,618.73
+2025-10-04,Latin America,Apparel,Wool Blend Sweater,25,2243.58
+2025-10-05,APAC,Electronics,Smart Home Hub,26,3589.24
+2025-10-05,Latin America,Beauty,Hydrating Face Serum,13,623.69
+2025-10-06,North America,Apparel,Performance Running Tee,66,2377.82
+2025-10-06,North America,Home & Kitchen,Air Purifier,16,2451.73
+2025-10-06,Europe,Apparel,Wool Blend Sweater,58,4862.19
+2025-10-06,Latin America,Home & Kitchen,Ceramic Cookware Set,11,1709.17
+2025-10-06,Latin America,Sporting Goods,Trail Running Shoes,14,1665.85
+2025-10-07,North America,Sporting Goods,Adjustable Dumbbell Set,42,3555.77
+2025-10-07,Europe,Electronics,Portable Charger,33,1070.54
+2025-10-08,APAC,Beauty,Matte Lipstick Duo,38,908.87
+2025-10-08,Latin America,Electronics,Smart Home Hub,14,1850.19
+2025-10-09,Latin America,Home & Kitchen,Air Purifier,25,4543.35
+2025-10-11,Europe,Beauty,Argan Oil Shampoo,11,203.99
+2025-10-11,APAC,Apparel,Wool Blend Sweater,43,4490.31
+2025-10-11,APAC,Sporting Goods,Adjustable Dumbbell Set,16,1301.02
+2025-10-12,Europe,Apparel,Classic Denim Jacket,18,1449.17
+2025-10-13,APAC,Home & Kitchen,Air Purifier,22,3492.03
+2025-10-14,North America,Electronics,Portable Charger,44,1488.65
+2025-10-14,APAC,Apparel,Performance Running Tee,42,1381.29
+2025-10-15,Latin America,Apparel,Performance Running Tee,13,384.98
+2025-10-16,North America,Beauty,Hydrating Face Serum,14,594.95
+2025-10-16,Europe,Electronics,Smart Home Hub,43,5653.45
+2025-10-16,APAC,Electronics,Wireless Earbuds Pro,12,1215.64
+2025-10-16,Latin America,Electronics,Portable Charger,21,700.55
+2025-10-17,Latin America,Sporting Goods,Adjustable Dumbbell Set,22,2240.25
+2025-10-18,Latin America,Beauty,Matte Lipstick Duo,13,353.57
+2025-10-19,North America,Home & Kitchen,Stainless Steel Blender,49,2859.29
+2025-10-20,North America,Apparel,Wool Blend Sweater,47,5010.08
+2025-10-20,APAC,Sporting Goods,Trail Running Shoes,37,3865.86
+2025-10-21,North America,Home & Kitchen,Ceramic Cookware Set,40,6438.32
+2025-10-21,APAC,Electronics,4K Streaming Stick,45,2178.37
+2025-10-21,Latin America,Beauty,Argan Oil Shampoo,29,549.49
+2025-10-22,North America,Apparel,Classic Denim Jacket,56,4242.62
+2025-10-22,Europe,Beauty,Matte Lipstick Duo,28,673.2
+2025-10-23,Europe,Home & Kitchen,Air Purifier,20,3267.86
+2025-10-23,Latin America,Electronics,Wireless Earbuds Pro,19,1839.6
+2025-10-24,North America,Electronics,4K Streaming Stick,59,3151.08
+2025-10-24,Europe,Apparel,Performance Running Tee,46,1594.67
+2025-10-24,Latin America,Apparel,Classic Denim Jacket,20,1490.65
+2025-10-24,Latin America,Home & Kitchen,Stainless Steel Blender,20,1466.97
+2025-10-25,North America,Beauty,Argan Oil Shampoo,74,1212.08
+2025-10-25,Europe,Sporting Goods,Yoga Mat Pro,25,1002.51
+2025-10-25,APAC,Home & Kitchen,Ceramic Cookware Set,27,4044.58
+2025-10-25,APAC,Beauty,Argan Oil Shampoo,18,339.55
+2025-10-26,Europe,Sporting Goods,Trail Running Shoes,16,2052.11
+2025-10-26,Europe,Beauty,Hydrating Face Serum,12,508.95
+2025-10-26,APAC,Sporting Goods,Yoga Mat Pro,19,674.27
+2025-10-27,North America,Sporting Goods,Trail Running Shoes,40,4930.12
+2025-10-27,Europe,Sporting Goods,Adjustable Dumbbell Set,41,3213.2
+2025-10-27,Latin America,Sporting Goods,Yoga Mat Pro,11,383.83
+2025-10-29,North America,Electronics,Wireless Earbuds Pro,73,6339.16
+2025-10-29,North America,Electronics,Smart Home Hub,27,3189.82
+2025-10-29,North America,Sporting Goods,Yoga Mat Pro,37,1512.3
+2025-10-30,Europe,Home & Kitchen,Ceramic Cookware Set,58,8149.26
+2025-10-30,APAC,Apparel,Classic Denim Jacket,30,2328.42
+2025-10-31,North America,Beauty,Matte Lipstick Duo,35,877.84
+2025-10-31,APAC,Electronics,Portable Charger,35,1267.6
+2025-11-01,Europe,Beauty,Argan Oil Shampoo,72,1438.7
+2025-11-01,APAC,Sporting Goods,Yoga Mat Pro,42,1616.39
+2025-11-01,Latin America,Beauty,Hydrating Face Serum,16,631.39
+2025-11-02,North America,Electronics,Smart Home Hub,35,5004.95
+2025-11-02,Europe,Home & Kitchen,Stainless Steel Blender,22,1409.66
+2025-11-02,Europe,Sporting Goods,Trail Running Shoes,65,7792.22
+2025-11-03,North America,Apparel,Classic Denim Jacket,59,4859.41
+2025-11-03,APAC,Apparel,Classic Denim Jacket,33,2503.23
+2025-11-04,North America,Electronics,Portable Charger,78,2648.68
+2025-11-04,Europe,Apparel,Performance Running Tee,45,1503.78
+2025-11-05,North America,Apparel,Performance Running Tee,27,880.29
+2025-11-05,APAC,Beauty,Argan Oil Shampoo,55,1025.6
+2025-11-06,North America,Beauty,Matte Lipstick Duo,34,828.73
+2025-11-06,North America,Beauty,Argan Oil Shampoo,15,280.77
+2025-11-06,APAC,Electronics,4K Streaming Stick,33,1690.5
+2025-11-06,Latin America,Electronics,Smart Home Hub,17,1873.05
+2025-11-07,Latin America,Home & Kitchen,Air Purifier,37,5897.54
+2025-11-08,Latin America,Home & Kitchen,Ceramic Cookware Set,21,2720.38
+2025-11-09,Europe,Electronics,Portable Charger,59,2142.47
+2025-11-09,APAC,Electronics,Wireless Earbuds Pro,38,3648.95
+2025-11-09,APAC,Home & Kitchen,Air Purifier,26,4717.12
+2025-11-10,North America,Apparel,Wool Blend Sweater,22,1932.12
+2025-11-10,Europe,Electronics,4K Streaming Stick,54,2807.13
+2025-11-11,APAC,Apparel,Performance Running Tee,43,1523.67
+2025-11-11,APAC,Apparel,Wool Blend Sweater,30,2846.13
+2025-11-13,North America,Home & Kitchen,Air Purifier,50,7813.39
+2025-11-13,APAC,Sporting Goods,Adjustable Dumbbell Set,52,5079.13
+2025-11-14,APAC,Electronics,Portable Charger,41,1431.44
+2025-11-14,APAC,Sporting Goods,Trail Running Shoes,12,1351.43
+2025-11-14,Latin America,Electronics,Portable Charger,10,401.69
+2025-11-14,Latin America,Home & Kitchen,Stainless Steel Blender,34,2645.1
+2025-11-15,Europe,Electronics,Smart Home Hub,16,1898.94
+2025-11-15,Europe,Home & Kitchen,Air Purifier,19,3192.0
+2025-11-16,North America,Electronics,4K Streaming Stick,49,2173.65
+2025-11-18,North America,Home & Kitchen,Stainless Steel Blender,74,5192.5
+2025-11-18,Europe,Sporting Goods,Yoga Mat Pro,42,1395.12
+2025-11-18,APAC,Home & Kitchen,Ceramic Cookware Set,12,1524.97
+2025-11-19,North America,Sporting Goods,Yoga Mat Pro,63,2472.74
+2025-11-19,Latin America,Beauty,Matte Lipstick Duo,25,628.79
+2025-11-20,Europe,Electronics,Wireless Earbuds Pro,40,3060.86
+2025-11-20,Europe,Beauty,Hydrating Face Serum,27,994.97
+2025-11-20,APAC,Beauty,Hydrating Face Serum,47,2048.27
+2025-11-21,North America,Beauty,Hydrating Face Serum,31,1364.66
+2025-11-21,Latin America,Electronics,4K Streaming Stick,26,1174.36
+2025-11-21,Latin America,Apparel,Performance Running Tee,34,1087.47
+2025-11-22,Europe,Apparel,Classic Denim Jacket,60,4255.74
+2025-11-22,Europe,Beauty,Matte Lipstick Duo,62,1521.57
+2025-11-22,APAC,Home & Kitchen,Stainless Steel Blender,56,4166.22
+2025-11-23,Europe,Sporting Goods,Adjustable Dumbbell Set,36,2985.08
+2025-11-23,Latin America,Electronics,Wireless Earbuds Pro,22,1681.26
+2025-11-23,Latin America,Apparel,Wool Blend Sweater,16,1613.67
+2025-11-24,North America,Sporting Goods,Trail Running Shoes,23,2779.04
+2025-11-24,Europe,Home & Kitchen,Ceramic Cookware Set,61,9962.63
+2025-11-25,APAC,Beauty,Matte Lipstick Duo,12,267.87
+2025-11-25,Latin America,Sporting Goods,Yoga Mat Pro,32,1184.97
+2025-11-26,North America,Home & Kitchen,Ceramic Cookware Set,62,9733.55
+2025-11-28,North America,Electronics,Wireless Earbuds Pro,16,1331.87
+2025-11-28,North America,Sporting Goods,Adjustable Dumbbell Set,60,5225.99
+2025-11-28,Latin America,Beauty,Argan Oil Shampoo,11,211.42
+2025-11-29,Latin America,Sporting Goods,Adjustable Dumbbell Set,11,852.65
+2025-11-30,Europe,Apparel,Wool Blend Sweater,28,2374.5
+2025-11-30,APAC,Electronics,Smart Home Hub,23,3409.33
+2025-11-30,Latin America,Apparel,Classic Denim Jacket,10,884.61
+2025-11-30,Latin America,Sporting Goods,Trail Running Shoes,32,3333.66
+2025-12-01,Europe,Beauty,Matte Lipstick Duo,60,1424.99
+2025-12-02,North America,Apparel,Classic Denim Jacket,36,2785.24
+2025-12-02,APAC,Home & Kitchen,Ceramic Cookware Set,49,7627.58
+2025-12-03,Europe,Electronics,Smart Home Hub,24,3267.27
+2025-12-04,North America,Home & Kitchen,Air Purifier,74,11555.29
+2025-12-05,North America,Home & Kitchen,Stainless Steel Blender,48,2810.65
+2025-12-05,North America,Sporting Goods,Yoga Mat Pro,42,1670.11
+2025-12-05,North America,Sporting Goods,Trail Running Shoes,19,2307.73
+2025-12-05,Latin America,Electronics,Smart Home Hub,29,4163.5
+2025-12-06,Europe,Sporting Goods,Adjustable Dumbbell Set,20,1838.47
+2025-12-07,North America,Electronics,Smart Home Hub,82,9749.13
+2025-12-08,APAC,Sporting Goods,Yoga Mat Pro,37,1456.99
+2025-12-09,North America,Beauty,Hydrating Face Serum,37,1643.84
+2025-12-09,APAC,Electronics,Smart Home Hub,29,3518.92
+2025-12-09,Latin America,Beauty,Hydrating Face Serum,23,1059.44
+2025-12-10,Europe,Electronics,Portable Charger,65,2443.42
+2025-12-10,Europe,Beauty,Argan Oil Shampoo,48,818.42
+2025-12-10,APAC,Electronics,4K Streaming Stick,37,1771.83
+2025-12-11,Europe,Electronics,Wireless Earbuds Pro,45,4470.51
+2025-12-11,Europe,Home & Kitchen,Stainless Steel Blender,54,3444.37
+2025-12-11,Latin America,Electronics,4K Streaming Stick,28,1238.49
+2025-12-12,North America,Electronics,Wireless Earbuds Pro,37,3552.69
+2025-12-12,Europe,Home & Kitchen,Ceramic Cookware Set,34,4551.67
+2025-12-12,Latin America,Electronics,Portable Charger,22,865.52
+2025-12-13,North America,Electronics,4K Streaming Stick,45,2087.11
+2025-12-13,North America,Electronics,Portable Charger,30,1136.8
+2025-12-13,Europe,Sporting Goods,Yoga Mat Pro,45,1577.05
+2025-12-13,APAC,Electronics,Portable Charger,47,1450.88
+2025-12-13,APAC,Apparel,Classic Denim Jacket,34,2711.52
+2025-12-13,Latin America,Sporting Goods,Yoga Mat Pro,6,230.5
+2025-12-14,Europe,Apparel,Classic Denim Jacket,64,5381.93
+2025-12-14,Europe,Home & Kitchen,Air Purifier,42,7264.03
+2025-12-15,APAC,Electronics,Wireless Earbuds Pro,51,5203.04
+2025-12-15,Latin America,Home & Kitchen,Stainless Steel Blender,34,2062.83
+2025-12-15,Latin America,Sporting Goods,Trail Running Shoes,17,2046.24
+2025-12-16,Europe,Electronics,4K Streaming Stick,58,2446.31
+2025-12-16,Latin America,Beauty,Argan Oil Shampoo,7,148.33
+2025-12-17,North America,Home & Kitchen,Ceramic Cookware Set,81,11153.03
+2025-12-17,North America,Sporting Goods,Adjustable Dumbbell Set,77,5856.6
+2025-12-21,North America,Beauty,Matte Lipstick Duo,19,432.55
+2025-12-21,Europe,Beauty,Hydrating Face Serum,25,972.93
+2025-12-22,North America,Apparel,Wool Blend Sweater,69,6853.95
+2025-12-22,North America,Beauty,Argan Oil Shampoo,73,1337.07
+2025-12-22,APAC,Apparel,Wool Blend Sweater,26,2105.5
+2025-12-22,APAC,Sporting Goods,Trail Running Shoes,42,5081.45
+2025-12-22,APAC,Beauty,Hydrating Face Serum,46,2006.33
+2025-12-22,Latin America,Home & Kitchen,Air Purifier,35,6345.11
+2025-12-23,Europe,Apparel,Performance Running Tee,58,1824.64
+2025-12-23,Europe,Apparel,Wool Blend Sweater,27,2202.52
+2025-12-23,APAC,Apparel,Performance Running Tee,22,804.94
+2025-12-24,Latin America,Electronics,Wireless Earbuds Pro,10,999.37
+2025-12-24,Latin America,Apparel,Wool Blend Sweater,32,3317.46
+2025-12-26,APAC,Sporting Goods,Adjustable Dumbbell Set,19,1844.17
+2025-12-26,APAC,Beauty,Argan Oil Shampoo,28,544.7
+2025-12-26,Latin America,Sporting Goods,Adjustable Dumbbell Set,22,1717.34
+2025-12-27,APAC,Home & Kitchen,Air Purifier,49,7291.27
+2025-12-27,Latin America,Apparel,Classic Denim Jacket,11,964.58
+2025-12-28,APAC,Home & Kitchen,Stainless Steel Blender,39,2846.66
+2025-12-29,APAC,Beauty,Matte Lipstick Duo,37,765.3
+2025-12-30,North America,Apparel,Performance Running Tee,70,2163.44
+2025-12-30,Europe,Sporting Goods,Trail Running Shoes,43,4429.07
+2025-12-31,Latin America,Apparel,Performance Running Tee,20,698.85
+2025-12-31,Latin America,Home & Kitchen,Ceramic Cookware Set,13,1984.71
+2025-12-31,Latin America,Beauty,Matte Lipstick Duo,17,429.4
+2026-01-01,Europe,Home & Kitchen,Stainless Steel Blender,17,1323.86
+2026-01-01,Europe,Sporting Goods,Adjustable Dumbbell Set,19,1837.32
+2026-01-02,Europe,Electronics,Smart Home Hub,34,4048.59
+2026-01-02,Europe,Sporting Goods,Trail Running Shoes,11,1202.79
+2026-01-02,APAC,Electronics,Wireless Earbuds Pro,26,2597.76
+2026-01-03,APAC,Apparel,Wool Blend Sweater,9,886.89
+2026-01-04,North America,Electronics,Portable Charger,15,595.29
+2026-01-04,Europe,Home & Kitchen,Air Purifier,30,4091.39
+2026-01-04,Europe,Beauty,Hydrating Face Serum,33,1376.12
+2026-01-04,APAC,Sporting Goods,Adjustable Dumbbell Set,30,2790.88
+2026-01-04,Latin America,Home & Kitchen,Ceramic Cookware Set,15,1987.56
+2026-01-05,Europe,Electronics,Portable Charger,34,1084.76
+2026-01-05,Europe,Home & Kitchen,Ceramic Cookware Set,26,4107.62
+2026-01-07,North America,Beauty,Argan Oil Shampoo,52,1121.09
+2026-01-07,Europe,Apparel,Performance Running Tee,35,1030.29
+2026-01-08,North America,Apparel,Performance Running Tee,48,1368.11
+2026-01-10,North America,Apparel,Classic Denim Jacket,53,3657.91
+2026-01-11,APAC,Beauty,Hydrating Face Serum,29,1181.0
+2026-01-12,Latin America,Apparel,Performance Running Tee,20,724.7
+2026-01-12,Latin America,Sporting Goods,Adjustable Dumbbell Set,20,1709.28
+2026-01-14,North America,Sporting Goods,Adjustable Dumbbell Set,50,4155.95
+2026-01-14,APAC,Sporting Goods,Trail Running Shoes,19,1954.67
+2026-01-14,Latin America,Apparel,Wool Blend Sweater,20,2026.0
+2026-01-14,Latin America,Sporting Goods,Trail Running Shoes,20,2558.9
+2026-01-15,North America,Apparel,Wool Blend Sweater,25,2695.18
+2026-01-15,Europe,Beauty,Argan Oil Shampoo,24,516.93
+2026-01-16,APAC,Apparel,Classic Denim Jacket,26,1993.66
+2026-01-18,North America,Electronics,Wireless Earbuds Pro,23,2114.6
+2026-01-18,Latin America,Electronics,Portable Charger,5,198.97
+2026-01-18,Latin America,Apparel,Classic Denim Jacket,10,691.6
+2026-01-18,Latin America,Beauty,Matte Lipstick Duo,4,108.36
+2026-01-19,Europe,Sporting Goods,Yoga Mat Pro,18,617.16
+2026-01-19,APAC,Home & Kitchen,Stainless Steel Blender,21,1353.11
+2026-01-20,APAC,Home & Kitchen,Ceramic Cookware Set,21,3002.72
+2026-01-20,APAC,Home & Kitchen,Air Purifier,18,3113.65
+2026-01-21,North America,Electronics,4K Streaming Stick,12,645.13
+2026-01-21,North America,Home & Kitchen,Air Purifier,13,2060.39
+2026-01-21,North America,Beauty,Matte Lipstick Duo,25,581.67
+2026-01-21,Europe,Electronics,4K Streaming Stick,29,1621.83
+2026-01-22,North America,Beauty,Hydrating Face Serum,25,1176.53
+2026-01-22,APAC,Electronics,4K Streaming Stick,21,1016.05
+2026-01-22,APAC,Beauty,Argan Oil Shampoo,13,280.61
+2026-01-22,Latin America,Electronics,Wireless Earbuds Pro,21,1626.29
+2026-01-22,Latin America,Home & Kitchen,Air Purifier,13,2282.35
+2026-01-23,North America,Home & Kitchen,Stainless Steel Blender,51,3383.86
+2026-01-23,North America,Sporting Goods,Yoga Mat Pro,25,933.86
+2026-01-24,North America,Home & Kitchen,Ceramic Cookware Set,41,6632.39
+2026-01-24,APAC,Beauty,Matte Lipstick Duo,8,187.78
+2026-01-24,Latin America,Electronics,Smart Home Hub,18,2539.18
+2026-01-25,Europe,Apparel,Wool Blend Sweater,12,1276.98
+2026-01-25,Europe,Beauty,Matte Lipstick Duo,20,493.49
+2026-01-25,APAC,Sporting Goods,Yoga Mat Pro,21,885.5
+2026-01-25,Latin America,Sporting Goods,Yoga Mat Pro,9,313.9
+2026-01-27,Europe,Electronics,Wireless Earbuds Pro,23,2146.96
+2026-01-27,Europe,Apparel,Classic Denim Jacket,34,2419.01
+2026-01-27,Latin America,Electronics,4K Streaming Stick,5,239.99
+2026-01-27,Latin America,Beauty,Hydrating Face Serum,16,707.28
+2026-01-27,Latin America,Beauty,Argan Oil Shampoo,17,277.36
+2026-01-28,APAC,Electronics,Portable Charger,17,628.22
+2026-01-29,APAC,Apparel,Performance Running Tee,8,264.32
+2026-01-30,North America,Electronics,Smart Home Hub,40,5391.02
+2026-01-31,North America,Sporting Goods,Trail Running Shoes,19,2040.34
+2026-01-31,APAC,Electronics,Smart Home Hub,7,1038.07
+2026-01-31,Latin America,Home & Kitchen,Stainless Steel Blender,9,577.57
+2026-02-01,Europe,Apparel,Wool Blend Sweater,22,1825.32
+2026-02-02,APAC,Sporting Goods,Trail Running Shoes,15,1465.39
+2026-02-02,Latin America,Apparel,Classic Denim Jacket,12,1023.32
+2026-02-03,North America,Apparel,Classic Denim Jacket,40,2853.36
+2026-02-03,APAC,Apparel,Performance Running Tee,10,346.19
+2026-02-04,APAC,Electronics,Wireless Earbuds Pro,20,1616.54
+2026-02-04,APAC,Electronics,Portable Charger,9,286.39
+2026-02-05,North America,Electronics,Smart Home Hub,32,4005.13
+2026-02-05,North America,Electronics,Portable Charger,40,1598.16
+2026-02-05,North America,Home & Kitchen,Ceramic Cookware Set,15,2251.89
+2026-02-05,APAC,Sporting Goods,Adjustable Dumbbell Set,17,1498.89
+2026-02-07,Europe,Electronics,Wireless Earbuds Pro,32,3073.7
+2026-02-09,North America,Electronics,Wireless Earbuds Pro,38,3188.2
+2026-02-09,North America,Sporting Goods,Yoga Mat Pro,17,648.39
+2026-02-10,North America,Apparel,Wool Blend Sweater,39,4012.7
+2026-02-10,North America,Beauty,Matte Lipstick Duo,10,232.46
+2026-02-10,Europe,Electronics,4K Streaming Stick,17,709.98
+2026-02-10,Europe,Beauty,Matte Lipstick Duo,31,681.85
+2026-02-10,Latin America,Home & Kitchen,Air Purifier,11,1893.01
+2026-02-11,North America,Electronics,4K Streaming Stick,23,1019.28
+2026-02-11,Europe,Home & Kitchen,Stainless Steel Blender,26,1806.93
+2026-02-11,APAC,Home & Kitchen,Air Purifier,29,4786.98
+2026-02-12,North America,Sporting Goods,Trail Running Shoes,26,2722.64
+2026-02-13,Europe,Apparel,Performance Running Tee,35,966.21
+2026-02-13,Europe,Home & Kitchen,Air Purifier,7,1054.49
+2026-02-13,Europe,Beauty,Hydrating Face Serum,24,976.48
+2026-02-13,Latin America,Electronics,Wireless Earbuds Pro,12,1085.4
+2026-02-14,North America,Apparel,Performance Running Tee,27,775.2
+2026-02-14,North America,Sporting Goods,Adjustable Dumbbell Set,29,2536.12
+2026-02-15,APAC,Beauty,Hydrating Face Serum,18,655.5
+2026-02-16,APAC,Apparel,Wool Blend Sweater,18,1742.7
+2026-02-17,Latin America,Apparel,Wool Blend Sweater,15,1227.98
+2026-02-17,Latin America,Home & Kitchen,Ceramic Cookware Set,15,2086.19
+2026-02-18,Europe,Electronics,Portable Charger,30,1050.08
+2026-02-18,Latin America,Sporting Goods,Trail Running Shoes,16,1675.96
+2026-02-19,North America,Home & Kitchen,Stainless Steel Blender,33,2502.07
+2026-02-19,APAC,Home & Kitchen,Stainless Steel Blender,18,1379.75
+2026-02-19,APAC,Home & Kitchen,Ceramic Cookware Set,23,3821.78
+2026-02-19,Latin America,Beauty,Argan Oil Shampoo,16,342.01
+2026-02-20,North America,Beauty,Argan Oil Shampoo,11,190.47
+2026-02-20,APAC,Apparel,Classic Denim Jacket,10,840.64
+2026-02-20,Latin America,Electronics,Portable Charger,12,376.01
+2026-02-20,Latin America,Beauty,Matte Lipstick Duo,19,433.2
+2026-02-21,APAC,Sporting Goods,Yoga Mat Pro,14,496.04
+2026-02-21,Latin America,Sporting Goods,Yoga Mat Pro,10,360.58
+2026-02-22,North America,Home & Kitchen,Air Purifier,12,1875.44
+2026-02-22,North America,Beauty,Hydrating Face Serum,33,1397.2
+2026-02-22,Latin America,Sporting Goods,Adjustable Dumbbell Set,14,1354.11
+2026-02-23,Europe,Home & Kitchen,Ceramic Cookware Set,28,3803.63
+2026-02-23,Europe,Sporting Goods,Yoga Mat Pro,37,1232.27
+2026-02-23,Latin America,Home & Kitchen,Stainless Steel Blender,11,734.41
+2026-02-24,Europe,Electronics,Smart Home Hub,21,2407.64
+2026-02-24,Latin America,Beauty,Hydrating Face Serum,19,909.18
+2026-02-25,Europe,Beauty,Argan Oil Shampoo,12,228.72
+2026-02-25,APAC,Electronics,4K Streaming Stick,15,785.14
+2026-02-26,Europe,Sporting Goods,Adjustable Dumbbell Set,38,3341.51
+2026-02-26,Latin America,Electronics,4K Streaming Stick,17,718.3
+2026-02-26,Latin America,Electronics,Smart Home Hub,14,1637.09
+2026-02-27,Europe,Apparel,Classic Denim Jacket,29,2163.04
+2026-02-27,APAC,Electronics,Smart Home Hub,23,2653.41
+2026-02-27,APAC,Beauty,Matte Lipstick Duo,13,325.54
+2026-02-27,Latin America,Apparel,Performance Running Tee,10,340.57
+2026-02-28,Europe,Sporting Goods,Trail Running Shoes,10,1098.39
+2026-02-28,APAC,Beauty,Argan Oil Shampoo,8,156.29
+2026-03-01,APAC,Electronics,Portable Charger,15,461.86
+2026-03-01,Latin America,Home & Kitchen,Stainless Steel Blender,10,591.78
+2026-03-02,Europe,Sporting Goods,Adjustable Dumbbell Set,29,2870.68
+2026-03-02,APAC,Electronics,4K Streaming Stick,17,801.5
+2026-03-03,North America,Electronics,Smart Home Hub,22,2733.0
+2026-03-03,Latin America,Electronics,Portable Charger,22,780.18
+2026-03-05,North America,Beauty,Matte Lipstick Duo,16,422.17
+2026-03-05,APAC,Apparel,Performance Running Tee,7,252.05
+2026-03-05,Latin America,Sporting Goods,Adjustable Dumbbell Set,5,451.14
+2026-03-08,North America,Home & Kitchen,Air Purifier,52,7412.13
+2026-03-08,APAC,Sporting Goods,Trail Running Shoes,17,2071.88
+2026-03-08,Latin America,Electronics,4K Streaming Stick,14,621.65
+2026-03-08,Latin America,Home & Kitchen,Ceramic Cookware Set,17,2559.85
+2026-03-10,North America,Electronics,Wireless Earbuds Pro,51,4809.27
+2026-03-10,North America,Sporting Goods,Adjustable Dumbbell Set,45,3525.77
+2026-03-10,Europe,Home & Kitchen,Stainless Steel Blender,33,2245.96
+2026-03-10,APAC,Sporting Goods,Yoga Mat Pro,12,404.27
+2026-03-10,Latin America,Electronics,Wireless Earbuds Pro,12,1104.78
+2026-03-10,Latin America,Beauty,Argan Oil Shampoo,7,144.62
+2026-03-11,North America,Home & Kitchen,Ceramic Cookware Set,50,7220.14
+2026-03-12,North America,Home & Kitchen,Stainless Steel Blender,22,1698.48
+2026-03-13,North America,Electronics,4K Streaming Stick,14,728.98
+2026-03-13,APAC,Electronics,Smart Home Hub,33,4097.25
+2026-03-13,Latin America,Apparel,Performance Running Tee,20,552.36
+2026-03-13,Latin America,Apparel,Wool Blend Sweater,22,1935.54
+2026-03-14,Europe,Home & Kitchen,Ceramic Cookware Set,40,6351.39
+2026-03-15,Europe,Electronics,Portable Charger,15,483.92
+2026-03-15,APAC,Beauty,Hydrating Face Serum,7,323.7
+2026-03-16,APAC,Apparel,Wool Blend Sweater,25,2117.64
+2026-03-16,APAC,Beauty,Matte Lipstick Duo,22,451.4
+2026-03-17,North America,Sporting Goods,Trail Running Shoes,10,1065.15
+2026-03-17,Europe,Sporting Goods,Trail Running Shoes,36,3772.01
+2026-03-17,Europe,Beauty,Matte Lipstick Duo,12,282.6
+2026-03-17,APAC,Beauty,Argan Oil Shampoo,22,445.41
+2026-03-18,Europe,Sporting Goods,Yoga Mat Pro,39,1575.99
+2026-03-19,Europe,Apparel,Wool Blend Sweater,41,3850.22
+2026-03-20,Europe,Electronics,Smart Home Hub,17,2356.51
+2026-03-20,APAC,Sporting Goods,Adjustable Dumbbell Set,20,1572.37
+2026-03-21,Latin America,Beauty,Hydrating Face Serum,7,261.79
+2026-03-22,North America,Apparel,Performance Running Tee,48,1348.66
+2026-03-22,North America,Apparel,Wool Blend Sweater,27,2458.68
+2026-03-22,Europe,Electronics,4K Streaming Stick,31,1732.99
+2026-03-22,Latin America,Electronics,Smart Home Hub,5,736.85
+2026-03-22,Latin America,Sporting Goods,Trail Running Shoes,12,1422.78
+2026-03-23,North America,Apparel,Classic Denim Jacket,45,3761.43
+2026-03-23,APAC,Apparel,Classic Denim Jacket,24,2035.64
+2026-03-23,APAC,Home & Kitchen,Stainless Steel Blender,19,1336.71
+2026-03-23,Latin America,Beauty,Matte Lipstick Duo,18,426.52
+2026-03-24,Europe,Electronics,Wireless Earbuds Pro,22,1905.64
+2026-03-25,North America,Sporting Goods,Yoga Mat Pro,32,1303.06
+2026-03-25,North America,Beauty,Hydrating Face Serum,36,1556.11
+2026-03-25,North America,Beauty,Argan Oil Shampoo,36,766.63
+2026-03-25,Europe,Beauty,Hydrating Face Serum,12,496.34
+2026-03-25,Latin America,Home & Kitchen,Air Purifier,15,2568.65
+2026-03-26,North America,Electronics,Portable Charger,23,715.11
+2026-03-26,Europe,Home & Kitchen,Air Purifier,28,4950.18
+2026-03-26,Latin America,Apparel,Classic Denim Jacket,22,1743.88
+2026-03-27,Europe,Apparel,Performance Running Tee,13,438.25
+2026-03-27,APAC,Home & Kitchen,Air Purifier,10,1799.99
+2026-03-27,Latin America,Sporting Goods,Yoga Mat Pro,16,668.26
+2026-03-29,APAC,Electronics,Wireless Earbuds Pro,15,1145.43
+2026-03-29,APAC,Home & Kitchen,Ceramic Cookware Set,8,1075.06
+2026-03-31,Europe,Apparel,Classic Denim Jacket,35,2704.62
+2026-03-31,Europe,Beauty,Argan Oil Shampoo,38,790.6
+2026-04-01,APAC,Home & Kitchen,Air Purifier,17,2761.61
+2026-04-02,North America,Apparel,Classic Denim Jacket,52,3851.49
+2026-04-02,North America,Beauty,Argan Oil Shampoo,45,960.58
+2026-04-03,APAC,Electronics,Smart Home Hub,31,4559.93
+2026-04-04,North America,Apparel,Performance Running Tee,48,1506.95
+2026-04-04,North America,Sporting Goods,Trail Running Shoes,14,1643.7
+2026-04-05,Europe,Apparel,Classic Denim Jacket,40,3286.69
+2026-04-06,North America,Beauty,Matte Lipstick Duo,43,986.04
+2026-04-06,Europe,Sporting Goods,Trail Running Shoes,27,2921.47
+2026-04-07,North America,Electronics,Portable Charger,24,931.26
+2026-04-07,APAC,Electronics,Wireless Earbuds Pro,10,984.2
+2026-04-07,Latin America,Beauty,Argan Oil Shampoo,20,370.49
+2026-04-08,Europe,Sporting Goods,Yoga Mat Pro,44,1434.2
+2026-04-09,Latin America,Home & Kitchen,Stainless Steel Blender,8,618.48
+2026-04-09,Latin America,Home & Kitchen,Ceramic Cookware Set,7,954.96
+2026-04-10,North America,Beauty,Hydrating Face Serum,31,1387.02
+2026-04-10,Europe,Beauty,Argan Oil Shampoo,34,742.63
+2026-04-11,APAC,Electronics,Portable Charger,27,1004.4
+2026-04-11,Latin America,Apparel,Performance Running Tee,24,704.75
+2026-04-11,Latin America,Sporting Goods,Trail Running Shoes,22,2511.03
+2026-04-12,Europe,Sporting Goods,Adjustable Dumbbell Set,23,2138.85
+2026-04-13,North America,Apparel,Wool Blend Sweater,46,4887.37
+2026-04-13,North America,Home & Kitchen,Stainless Steel Blender,26,1601.89
+2026-04-13,APAC,Sporting Goods,Trail Running Shoes,37,4416.1
+2026-04-14,North America,Sporting Goods,Adjustable Dumbbell Set,14,1284.3
+2026-04-15,Europe,Apparel,Performance Running Tee,9,250.61
+2026-04-15,Europe,Home & Kitchen,Ceramic Cookware Set,44,6135.03
+2026-04-15,APAC,Electronics,4K Streaming Stick,12,625.64
+2026-04-15,APAC,Sporting Goods,Adjustable Dumbbell Set,31,2801.75
+2026-04-16,North America,Electronics,Smart Home Hub,22,3053.65
+2026-04-17,North America,Electronics,4K Streaming Stick,29,1555.46
+2026-04-17,North America,Home & Kitchen,Air Purifier,23,3199.08
+2026-04-17,APAC,Home & Kitchen,Stainless Steel Blender,13,1012.66
+2026-04-17,APAC,Beauty,Hydrating Face Serum,19,776.32
+2026-04-17,Latin America,Electronics,Wireless Earbuds Pro,11,1090.01
+2026-04-17,Latin America,Apparel,Classic Denim Jacket,7,491.07
+2026-04-17,Latin America,Apparel,Wool Blend Sweater,23,2411.76
+2026-04-18,Europe,Beauty,Hydrating Face Serum,12,545.57
+2026-04-18,APAC,Apparel,Classic Denim Jacket,23,2004.61
+2026-04-18,Latin America,Home & Kitchen,Air Purifier,6,994.35
+2026-04-19,Europe,Home & Kitchen,Stainless Steel Blender,9,548.37
+2026-04-19,APAC,Beauty,Matte Lipstick Duo,9,246.61
+2026-04-19,Latin America,Sporting Goods,Adjustable Dumbbell Set,24,1914.41
+2026-04-20,Europe,Electronics,Wireless Earbuds Pro,46,3817.11
+2026-04-20,APAC,Sporting Goods,Yoga Mat Pro,34,1123.68
+2026-04-21,Europe,Electronics,Smart Home Hub,23,2978.65
+2026-04-21,APAC,Beauty,Argan Oil Shampoo,9,169.25
+2026-04-21,Latin America,Beauty,Matte Lipstick Duo,20,446.11
+2026-04-22,Latin America,Sporting Goods,Yoga Mat Pro,17,723.91
+2026-04-23,North America,Home & Kitchen,Ceramic Cookware Set,34,5557.56
+2026-04-23,Europe,Beauty,Matte Lipstick Duo,25,689.35
+2026-04-23,APAC,Apparel,Wool Blend Sweater,26,2687.63
+2026-04-24,Europe,Electronics,Portable Charger,33,1311.89
+2026-04-25,Europe,Apparel,Wool Blend Sweater,32,2914.28
+2026-04-25,Europe,Home & Kitchen,Air Purifier,11,1558.9
+2026-04-25,Latin America,Electronics,4K Streaming Stick,16,804.65
+2026-04-25,Latin America,Electronics,Smart Home Hub,24,3033.42
+2026-04-26,Europe,Electronics,4K Streaming Stick,44,1881.14
+2026-04-26,APAC,Home & Kitchen,Ceramic Cookware Set,11,1733.94
+2026-04-27,North America,Sporting Goods,Yoga Mat Pro,18,641.68
+2026-04-27,Latin America,Beauty,Hydrating Face Serum,22,807.91
+2026-04-28,APAC,Apparel,Performance Running Tee,11,374.13
+2026-04-29,North America,Electronics,Wireless Earbuds Pro,12,1206.85
+2026-04-30,Latin America,Electronics,Portable Charger,22,846.55
+2026-05-02,North America,Apparel,Classic Denim Jacket,20,1520.51
+2026-05-02,Europe,Electronics,Portable Charger,21,756.5
+2026-05-02,Europe,Home & Kitchen,Ceramic Cookware Set,33,4346.68
+2026-05-04,Europe,Sporting Goods,Trail Running Shoes,26,3169.62
+2026-05-05,Europe,Apparel,Wool Blend Sweater,47,4769.75
+2026-05-05,Europe,Beauty,Matte Lipstick Duo,17,409.12
+2026-05-05,APAC,Electronics,Smart Home Hub,19,2534.14
+2026-05-06,North America,Beauty,Hydrating Face Serum,56,2658.06
+2026-05-06,APAC,Electronics,Portable Charger,21,760.69
+2026-05-06,APAC,Beauty,Hydrating Face Serum,26,1164.46
+2026-05-06,Latin America,Home & Kitchen,Stainless Steel Blender,16,1098.81
+2026-05-07,Latin America,Electronics,Smart Home Hub,14,1954.98
+2026-05-07,Latin America,Apparel,Performance Running Tee,18,662.08
+2026-05-08,Europe,Electronics,Smart Home Hub,18,2219.53
+2026-05-08,APAC,Sporting Goods,Trail Running Shoes,33,3788.61
+2026-05-08,Latin America,Sporting Goods,Yoga Mat Pro,11,392.73
+2026-05-09,Latin America,Sporting Goods,Adjustable Dumbbell Set,19,1534.89
+2026-05-10,North America,Sporting Goods,Yoga Mat Pro,63,2655.54
+2026-05-10,Latin America,Beauty,Hydrating Face Serum,21,932.34
+2026-05-11,North America,Apparel,Wool Blend Sweater,59,5301.18
+2026-05-11,North America,Home & Kitchen,Air Purifier,24,3383.86
+2026-05-11,Europe,Beauty,Hydrating Face Serum,33,1330.12
+2026-05-11,Latin America,Electronics,4K Streaming Stick,15,715.81
+2026-05-12,APAC,Home & Kitchen,Stainless Steel Blender,19,1140.68
+2026-05-13,North America,Electronics,Portable Charger,28,854.45
+2026-05-14,North America,Sporting Goods,Trail Running Shoes,25,3106.86
+2026-05-14,APAC,Home & Kitchen,Ceramic Cookware Set,28,4421.45
+2026-05-15,North America,Apparel,Performance Running Tee,22,726.53
+2026-05-15,North America,Sporting Goods,Adjustable Dumbbell Set,25,1955.87
+2026-05-15,Europe,Sporting Goods,Adjustable Dumbbell Set,42,3490.98
+2026-05-15,APAC,Electronics,4K Streaming Stick,12,657.35
+2026-05-16,North America,Electronics,Smart Home Hub,25,3522.36
+2026-05-16,North America,Beauty,Argan Oil Shampoo,66,1241.52
+2026-05-16,Latin America,Apparel,Wool Blend Sweater,17,1524.76
+2026-05-16,Latin America,Beauty,Matte Lipstick Duo,12,274.94
+2026-05-17,Europe,Beauty,Argan Oil Shampoo,10,163.72
+2026-05-18,North America,Electronics,4K Streaming Stick,27,1504.24
+2026-05-18,Europe,Apparel,Performance Running Tee,9,254.09
+2026-05-18,Europe,Home & Kitchen,Air Purifier,21,3225.16
+2026-05-18,Latin America,Home & Kitchen,Ceramic Cookware Set,13,2038.81
+2026-05-19,APAC,Apparel,Wool Blend Sweater,18,1871.98
+2026-05-20,Europe,Sporting Goods,Yoga Mat Pro,38,1278.87
+2026-05-20,APAC,Sporting Goods,Adjustable Dumbbell Set,24,2435.3
+2026-05-21,North America,Electronics,Wireless Earbuds Pro,13,1292.02
+2026-05-22,APAC,Beauty,Argan Oil Shampoo,16,310.62
+2026-05-23,APAC,Electronics,Wireless Earbuds Pro,19,1677.68
+2026-05-23,Latin America,Electronics,Wireless Earbuds Pro,7,533.09
+2026-05-24,North America,Beauty,Matte Lipstick Duo,28,725.05
+2026-05-24,APAC,Home & Kitchen,Air Purifier,38,6276.3
+2026-05-24,Latin America,Apparel,Classic Denim Jacket,6,417.19
+2026-05-24,Latin America,Home & Kitchen,Air Purifier,21,3643.17
+2026-05-25,North America,Home & Kitchen,Ceramic Cookware Set,32,4725.82
+2026-05-25,Europe,Home & Kitchen,Stainless Steel Blender,26,1526.8
+2026-05-25,APAC,Beauty,Matte Lipstick Duo,37,794.17
+2026-05-26,APAC,Sporting Goods,Yoga Mat Pro,42,1633.57
+2026-05-27,Europe,Apparel,Classic Denim Jacket,37,2860.53
+2026-05-27,APAC,Apparel,Classic Denim Jacket,18,1335.08
+2026-05-27,APAC,Apparel,Performance Running Tee,25,797.56
+2026-05-28,North America,Home & Kitchen,Stainless Steel Blender,30,1978.01
+2026-05-29,Europe,Electronics,Wireless Earbuds Pro,22,1677.91
+2026-05-30,Latin America,Electronics,Portable Charger,16,618.53
+2026-05-30,Latin America,Beauty,Argan Oil Shampoo,27,547.11
+2026-05-31,Europe,Electronics,4K Streaming Stick,26,1257.65
+2026-05-31,Latin America,Sporting Goods,Trail Running Shoes,28,2945.6
+2026-06-01,APAC,Apparel,Classic Denim Jacket,18,1292.6
+2026-06-02,Latin America,Apparel,Classic Denim Jacket,28,2447.97
+2026-06-02,Latin America,Home & Kitchen,Air Purifier,17,2713.74
+2026-06-02,Latin America,Beauty,Argan Oil Shampoo,30,496.3
+2026-06-03,North America,Apparel,Classic Denim Jacket,34,2606.15
+2026-06-03,Europe,Electronics,4K Streaming Stick,42,1892.67
+2026-06-03,APAC,Electronics,Smart Home Hub,24,2720.19
+2026-06-03,Latin America,Electronics,Smart Home Hub,19,2471.72
+2026-06-03,Latin America,Home & Kitchen,Ceramic Cookware Set,29,4136.23
+2026-06-04,APAC,Sporting Goods,Yoga Mat Pro,34,1462.79
+2026-06-05,North America,Sporting Goods,Trail Running Shoes,13,1477.99
+2026-06-05,Europe,Sporting Goods,Yoga Mat Pro,52,1957.04
+2026-06-05,APAC,Electronics,Portable Charger,27,1068.56
+2026-06-05,APAC,Beauty,Hydrating Face Serum,27,1118.68
+2026-06-06,Europe,Beauty,Matte Lipstick Duo,10,228.27
+2026-06-06,APAC,Electronics,Wireless Earbuds Pro,33,3059.23
+2026-06-07,North America,Beauty,Argan Oil Shampoo,60,1067.24
+2026-06-07,Europe,Sporting Goods,Trail Running Shoes,49,5209.24
+2026-06-07,Latin America,Apparel,Performance Running Tee,21,601.41
+2026-06-07,Latin America,Beauty,Hydrating Face Serum,21,761.68
+2026-06-08,North America,Sporting Goods,Adjustable Dumbbell Set,16,1386.96
+2026-06-09,North America,Apparel,Performance Running Tee,59,1726.0
+2026-06-10,North America,Electronics,Wireless Earbuds Pro,20,1874.32
+2026-06-10,North America,Electronics,Portable Charger,15,596.71
+2026-06-10,Europe,Electronics,Wireless Earbuds Pro,41,4095.57
+2026-06-10,Europe,Home & Kitchen,Stainless Steel Blender,53,3073.42
+2026-06-10,Europe,Beauty,Argan Oil Shampoo,38,777.73
+2026-06-11,Europe,Home & Kitchen,Air Purifier,24,4375.92
+2026-06-11,Latin America,Apparel,Wool Blend Sweater,28,2613.59
+2026-06-12,North America,Electronics,Smart Home Hub,72,10136.78
+2026-06-12,APAC,Sporting Goods,Trail Running Shoes,33,3384.57
+2026-06-12,Latin America,Electronics,Portable Charger,7,249.72
+2026-06-12,Latin America,Beauty,Matte Lipstick Duo,24,583.11
+2026-06-13,North America,Electronics,4K Streaming Stick,68,3226.57
+2026-06-13,APAC,Electronics,4K Streaming Stick,41,2018.21
+2026-06-13,APAC,Home & Kitchen,Air Purifier,36,6450.56
+2026-06-13,Latin America,Sporting Goods,Trail Running Shoes,12,1143.62
+2026-06-15,Latin America,Sporting Goods,Adjustable Dumbbell Set,20,1811.4
+2026-06-18,Europe,Sporting Goods,Adjustable Dumbbell Set,36,3578.16
+2026-06-19,Europe,Home & Kitchen,Ceramic Cookware Set,39,6381.87
+2026-06-19,APAC,Apparel,Wool Blend Sweater,37,2999.81
+2026-06-20,APAC,Beauty,Matte Lipstick Duo,23,585.44
+2026-06-21,APAC,Home & Kitchen,Stainless Steel Blender,22,1377.65
+2026-06-22,North America,Home & Kitchen,Air Purifier,69,10068.1
+2026-06-22,APAC,Home & Kitchen,Ceramic Cookware Set,13,1775.75
+2026-06-22,Latin America,Electronics,Wireless Earbuds Pro,27,2591.77
+2026-06-22,Latin America,Electronics,4K Streaming Stick,26,1416.61
+2026-06-22,Latin America,Home & Kitchen,Stainless Steel Blender,11,766.66
+2026-06-22,Latin America,Sporting Goods,Yoga Mat Pro,27,1094.73
+2026-06-23,North America,Home & Kitchen,Stainless Steel Blender,29,1740.82
+2026-06-23,North America,Sporting Goods,Yoga Mat Pro,42,1682.75
+2026-06-24,North America,Home & Kitchen,Ceramic Cookware Set,49,6556.05
+2026-06-24,Europe,Electronics,Smart Home Hub,45,6565.46
+2026-06-24,Europe,Beauty,Hydrating Face Serum,32,1246.13
+2026-06-25,APAC,Apparel,Performance Running Tee,19,576.92
+2026-06-27,North America,Apparel,Wool Blend Sweater,46,4937.69
+2026-06-27,Europe,Apparel,Classic Denim Jacket,18,1580.75
+2026-06-27,Europe,Apparel,Performance Running Tee,29,926.71
+2026-06-29,North America,Beauty,Matte Lipstick Duo,67,1597.12
+2026-06-29,APAC,Sporting Goods,Adjustable Dumbbell Set,36,3022.31
+2026-06-30,North America,Beauty,Hydrating Face Serum,22,966.38
+2026-06-30,Europe,Electronics,Portable Charger,55,1877.58
+2026-06-30,Europe,Apparel,Wool Blend Sweater,47,4963.68
+2026-06-30,APAC,Beauty,Argan Oil Shampoo,27,518.77
